@@ -1,0 +1,43 @@
+*{
+    background-color: #fff;
+}
+.btn-navbar div:hover{
+   border-bottom: 3px solid orangered;
+}
+.main-container{
+    width: 80%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    margin: auto;
+    background-color: #fff;
+    
+}
+.Logo{
+    width: 165px;
+    height: 70px;
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+}
+.for_employers{
+    background-color: "white";
+    box-shadow: none;
+    border-left: 0.5 px solid; 
+    color: #445578;
+}
+.btn-navbar{
+    margin-left: 80px;margin-top: 10px;color: #445578;font-weight: 500;
+
+}
+.side-nav{
+    margin-left: 320px;
+}
+.Topcompanies h1:hover{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    color: #445578;
+}
+.pagintion button:hover{
+    background: #445578;
+    color: red;
+}
